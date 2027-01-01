@@ -1,5 +1,9 @@
 dafeiyu-voice-lora
-Copyright 2027 dafeiyu-voice-lora contributors
+Copyright 2027 木鲸 (mumu-whale)
+
+- 声线名称：沐沐（大肥鱼）｜原作者：木鲸（GitHub: mumu-whale）｜声线卡版本：v1 定版
+- 声线卡文本（docs/VOICE_CARD.md）：CC BY 4.0，署名「木鲸 / mumu-whale · 大肥鱼（沐沐）· 声线卡 v1 定版」
+- Adapter 权重（GitHub Release v1.0.0）：Qwen3-TTS-12Hz-1.7B-Base（Apache-2.0）上的 LoRA 微调
 
 This repository includes code adapted from Qwen3-TTS
 ( https://github.com/QwenLM/Qwen3-TTS ), Copyright 2026 The Alibaba Qwen team,

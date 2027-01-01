@@ -137,8 +137,28 @@ python tools/make_trial_pack.py --eval-dir out --texts-jsonl examples/eval_texts
 - 混用不同参考音时 **batch_size 必须 1**。
 - 更多见 `docs/TRAINING_PLAN.md` §5.3、§9。
 
-## 许可与致谢
+## 署名 / Attribution
 
-- 本仓库代码 Apache-2.0（`LICENSE`）；源于 Qwen3-TTS 的部分保留署名与许可（`NOTICE`）。
-- Qwen3-TTS 模型权重与 Tokenizer 按各自发布许可使用；训练所得 LoRA 权重与音频数据由使用者自行负责（本仓库不含）。
-- 致谢：QwenLM/Qwen3-TTS（Apache-2.0，commit 022e286）；社区对照实现的思路。
+| 项 | 内容 |
+|---|---|
+| 声线名称 | 沐沐（大肥鱼） |
+| 原作者 | 木鲸（GitHub: mumu-whale） |
+| 声线卡版本 | v1 定版（正文见 `docs/VOICE_CARD.md`） |
+| Adapter 权重及配置 | GitHub Release v1.0.0：`adapter.safetensors`（69,775,688 B，sha256 `6bc559ba…b3d3b493`）+ `adapter_config.json` + `train_meta.json` + `SHA256SUMS.txt` |
+| 模型来源 / 训练基础 | QwenLM/Qwen3-TTS @ 022e286（Apache-2.0）的 Qwen3-TTS-12Hz-1.7B-Base（权重按发布页许可）+ 本仓库的 LoRA 训练方案与脚本 |
+| 使用限制 | 遵守 Qwen3-TTS 的 Apache-2.0 及权重发布许可；不得冒用「DeepSeek 官方」；个人项目，非 DeepSeek 官方；对外转用请保留本署名 |
+
+如果你用这把声线做了作品，欢迎署名「大肥鱼轻语 LoRA v1.0.0 · 木鲸（mumu-whale）」并附仓库链接。
+
+## 许可
+
+- **代码与训练方案**（`src/` `tools/` `docs/TRAINING_PLAN.md` `configs/`）：Apache-2.0（`LICENSE`）；源于 Qwen3-TTS 的部分保留署名与许可（`NOTICE`）。
+- **声线卡文本**（`docs/VOICE_CARD.md`，原文 `大肥鱼-声线设计\声线卡_轻语定版_v1.txt`）：**CC BY 4.0**（https://creativecommons.org/licenses/by/4.0/），署名「**木鲸（mumu-whale）· 大肥鱼（沐沐）· 声线卡 v1 定版**」；可转载、改编、商用，请保留署名与许可链接。
+- Qwen3-TTS 模型权重与 Tokenizer 按各自发布许可使用；本仓库不含音频、底模与 merged 权重。
+
+## 致谢
+
+- QwenLM/Qwen3-TTS（Apache-2.0，commit 022e286）；社区对照实现的思路。
+- 彩蛋（千问的吐槽，原作者认领）：
+
+  > 沐沐：本鱼虽然诞生于一次失败的耳语训练，但本鱼拒绝再次接受耳语训练。🐟
