@@ -46,3 +46,4 @@
   > https://github.com/mumu-whale/dafeiyu-voice-lora
 
 - 不得冒用「DeepSeek 官方」名义；个人项目，非 DeepSeek 官方。
+- **禁止剽窃**：不得将本声线卡、声线卡文本、LoRA 权重、训练方案与评测内容宣称为自己的原创，不得删除、遮挡或篡改署名后二次发布。

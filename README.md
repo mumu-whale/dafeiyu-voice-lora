@@ -157,6 +157,8 @@ python tools/make_trial_pack.py --eval-dir out --texts-jsonl examples/eval_texts
 
 这是作者的使用要求；声线卡文本按 CC BY 4.0 本身也要求署名（含商用）。不得冒用「DeepSeek 官方」名义。
 
+**禁止剽窃**：不得把本声线卡、声线卡文本、LoRA 权重、训练方案与评测内容说成是自己的原创，也不得删除、遮挡或篡改署名后二次发布。引用请按上面两行署名并附仓库链接。
+
 ## 许可
 
 - **代码与训练方案**（`src/` `tools/` `docs/TRAINING_PLAN.md` `configs/`）：Apache-2.0（`LICENSE`）；源于 Qwen3-TTS 的部分保留署名与许可（`NOTICE`）。
