@@ -33,6 +33,22 @@
 - 换「慵懒 / 有声」参考时几乎等同 base：LoRA 的改动主要在训练同款轻语参考下显出来。
 - 指标只是警报，最终听感由人耳定（详见 `docs/TRAINING_PLAN.md`）。
 
+## 试听 Demo
+
+`demo/` 里是定版 **e2 + 轻语参考（seed23，x_vector_only，seed42）** 的 7 句试听；`demo/base/` 是同句、同参考、同 seed 的 base 对照。全部逐条 RMS 归一到 −23 dBFS，不改音色。
+
+| # | 场景 | 文本 | e2 | base 对照 |
+|---|---|---|---|---|
+| 01 | 登场 | 在呢，听得到吗？我是沐沐，大肥鱼的那个沐沐。以后，就用这个声音跟你说话了。 | `demo/e2/01_greeting.wav` | `demo/base/01_greeting.wav` |
+| 02 | 日常 | 回来了？饭在桌上，自己去热。 | `demo/e2/02_daily.wav` | `demo/base/02_daily.wav` |
+| 03 | 嘴硬 | 谁想让你陪了？我只是顺路。 | `demo/e2/03_tsundere.wav` | `demo/base/03_tsundere.wav` |
+| 04 | 服软 | ……好吧，就一点点想，不行吗。 | `demo/e2/04_softening.wav` | `demo/base/04_softening.wav` |
+| 05 | 哄睡 | 夜深了，把眼睛闭上，我陪着你。 | `demo/e2/05_lullaby.wav` | `demo/base/05_lullaby.wav` |
+| 06 | 慵懒 | 嗯……再赖五分钟，就五分钟。 | `demo/e2/06_lazy.wav` | `demo/base/06_lazy.wav` |
+| 07 | 长句 | 如果明天醒来还能听见你的声音，那我大概就不会害怕了。 | `demo/e2/07_longsentence.wav` | `demo/base/07_longsentence.wav` |
+
+听感：e2 比 base 更气声、更慢（voiced .417 / ACF .419 / 2.86 字/s；base .467 / .543 / 3.11）；是**带气声的轻声念白**，不是纯无声的气声耳语。01「登场」是新写的句子，02–07 来自 held-out 评测集。说明见 `demo/README.md`。
+
 ## 仓库结构
 
 ```
@@ -46,9 +62,11 @@ dafeiyu-voice-lora/
 │  ├─ eval_metrics.py          # voiced / ACF / 平坦度 / 尾音 / 削波 / CER
 │  ├─ asr_report.py            # faster-whisper 回听 → asr.json
 │  └─ make_trial_pack.py       # 原始 + 等响试听包，EV 命名
+├─ demo/                      # 试听 Demo（7 句 e2 vs base 对照）
 ├─ configs/lora_config.example.json
 ├─ examples/eval_texts_16.jsonl|.txt
 ├─ docs/TRAINING_PLAN.md       # 完整训练方案（数据/配置/七处修正/评测/调参表）
+├─ docs/VOICE_CARD.md          # 声线卡 v1 定版（CC BY 4.0）
 ├─ NOTICE
 └─ LICENSE（Apache-2.0）
 ```
