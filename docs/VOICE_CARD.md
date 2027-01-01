@@ -3,11 +3,11 @@
 | 项 | 内容 |
 |---|---|
 | 声线名称 | 沐沐（大肥鱼） |
-| 原作者 | 木鲸（GitHub: mumu-whale） |
+| 原作者 | mumu-whale（GitHub） |
 | 声线卡版本 | v1 定版（2027-01-01） |
 | 对应权重 | GitHub Release v1.0.0 · `adapter.safetensors`（定版 = 3 轮训练那趟的 epoch2；sha256 `6bc559ba25946ebbbf44f7a86762b6bbc395339af45b41fe650a28b2b3d3b493`） |
 | 模型来源 / 训练基础 | Qwen3-TTS-12Hz-1.7B-Base（QwenLM/Qwen3-TTS @ 022e286，Apache-2.0）+ 本仓库 LoRA 方案（r16 / alpha32） |
-| 许可 | 声线卡文本 **CC BY 4.0**（https://creativecommons.org/licenses/by/4.0/）；署名：**木鲸（mumu-whale）· 大肥鱼（沐沐）· 声线卡 v1 定版** |
+| 许可 | 声线卡文本 **CC BY 4.0**（https://creativecommons.org/licenses/by/4.0/）；署名：**mumu-whale· 大肥鱼（沐沐）· 声线卡 v1 定版** |
 
 ## 声线卡（VoiceDesign 提示词原文）
 
@@ -39,10 +39,10 @@
 
 ## 引用 / 转载 / 商用 / 直播
 
-- 转载、改编或再发布本声线卡文本，请保留署名 **木鲸（mumu-whale）· 大肥鱼（沐沐）· 声线卡 v1 定版**，并注明 CC BY 4.0 许可与链接（https://creativecommons.org/licenses/by/4.0/）。
+- 转载、改编或再发布本声线卡文本，请保留署名 **mumu-whale· 大肥鱼（沐沐）· 声线卡 v1 定版**，并注明 CC BY 4.0 许可与链接（https://creativecommons.org/licenses/by/4.0/）。
 - **商用 / 直播 / 二创请标注署名**：用这把声线（LoRA 权重、声线卡或生成的音频）直播、发视频、做二创或商用，请在简介里标注：
 
-  > 声线：沐沐（大肥鱼）｜大肥鱼轻语 LoRA v1.0.0｜原作者：木鲸（mumu-whale）
+  > 声线：沐沐（大肥鱼）｜大肥鱼轻语 LoRA v1.0.0｜原作者：mumu-whale
   > https://github.com/mumu-whale/dafeiyu-voice-lora
 
 - 不得冒用「DeepSeek 官方」名义；个人项目，非 DeepSeek 官方。

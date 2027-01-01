@@ -18,4 +18,4 @@
 
 - 听点：e2 比 base **更气声、更慢**（voiced .417 / ACF .419 / 2.86 字/s；base .467 / .543 / 3.11），是**带气声的轻声念白**，不是纯无声的气声耳语。
 - 01「登场」是新写的句子（不在训练/评测文本里）；02–07 来自 held-out 评测集 EV01/03/04/06/07/08。
-- 声线：沐沐（大肥鱼）｜大肥鱼轻语 LoRA v1.0.0｜原作者：木鲸（mumu-whale）｜https://github.com/mumu-whale/dafeiyu-voice-lora
+- 声线：沐沐（大肥鱼）｜大肥鱼轻语 LoRA v1.0.0｜原作者：mumu-whale｜https://github.com/mumu-whale/dafeiyu-voice-lora
