@@ -1,0 +1,23 @@
+dafeiyu-voice-lora
+Copyright 2027 dafeiyu-voice-lora contributors
+
+This repository includes code adapted from Qwen3-TTS
+( https://github.com/QwenLM/Qwen3-TTS ), Copyright 2026 The Alibaba Qwen team,
+licensed under the Apache License, Version 2.0.
+
+Specifically:
+- src/train_lora.py is built on the design of finetuning/sft_12hz.py and
+  finetuning/dataset.py from Qwen3-TTS at commit 022e286 (with fixes marked
+  [F1]-[F5], [N1] in the file header);
+- finetuning/prepare_data.py and finetuning/dataset.py from that same upstream
+  snippet are required at runtime; the user supplies them via
+  third_party/qwen3-tts-upstream (not bundled in this repository);
+- src/prepare_train_jsonl.py, src/merge_lora.py, src/infer_lora_merged.py and the
+  tools/ scripts are original to this project, written for Qwen3-TTS.
+
+The base model Qwen3-TTS-12Hz-1.7B-Base and the Qwen3-TTS-Tokenizer-12Hz weights
+are subject to their own licences from their publishers. No model weights, training
+audio, reference voices or merged checkpoints are included in this repository.
+
+Metric definitions in tools/eval_metrics.py follow the author's earlier ASMR
+evaluation script (internal, not bundled).

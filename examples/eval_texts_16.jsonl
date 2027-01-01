@@ -1,0 +1,16 @@
+{"id": "EV01", "category": "日常", "text": "回来了？饭在桌上，自己去热。", "split": "heldout_eval", "not_in_train": true}
+{"id": "EV02", "category": "疑问", "text": "你刚才……是不是偷偷看我了？", "split": "heldout_eval", "not_in_train": true}
+{"id": "EV03", "category": "嘴硬", "text": "谁想让你陪了？我只是顺路。", "split": "heldout_eval", "not_in_train": true}
+{"id": "EV04", "category": "服软", "text": "……好吧，就一点点想，不行吗。", "split": "heldout_eval", "not_in_train": true}
+{"id": "EV05", "category": "近耳", "text": "别动，让我在你耳边说一句。", "split": "heldout_eval", "not_in_train": true}
+{"id": "EV06", "category": "哄睡", "text": "夜深了，把眼睛闭上，我陪着你。", "split": "heldout_eval", "not_in_train": true}
+{"id": "EV07", "category": "慵懒", "text": "嗯……再赖五分钟，就五分钟。", "split": "heldout_eval", "not_in_train": true}
+{"id": "EV08", "category": "长句", "text": "如果明天醒来还能听见你的声音，那我大概就不会害怕了。", "split": "heldout_eval", "not_in_train": true}
+{"id": "EV09", "category": "日常", "text": "今天回来得挺早，先去洗手吧。", "split": "heldout_eval", "not_in_train": true}
+{"id": "EV10", "category": "疑问", "text": "你一直看着我干什么呀？", "split": "heldout_eval", "not_in_train": true}
+{"id": "EV11", "category": "嘴硬", "text": "我才没有特意等你呢，别多想。", "split": "heldout_eval", "not_in_train": true}
+{"id": "EV12", "category": "服软", "text": "好啦好啦，这次就算我不对行了吧。", "split": "heldout_eval", "not_in_train": true}
+{"id": "EV13", "category": "近耳", "text": "再靠近一点，我有件事只告诉你。", "split": "heldout_eval", "not_in_train": true}
+{"id": "EV14", "category": "哄睡", "text": "困了就闭上眼睛，我在这儿陪着你。", "split": "heldout_eval", "not_in_train": true}
+{"id": "EV15", "category": "慵懒", "text": "唔……不想动，再让我懒一会儿嘛。", "split": "heldout_eval", "not_in_train": true}
+{"id": "EV16", "category": "长句", "text": "要是哪天你觉得累了，就回来听我说说话，我一直都在。", "split": "heldout_eval", "not_in_train": true}

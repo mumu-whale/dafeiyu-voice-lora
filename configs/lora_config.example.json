@@ -1,0 +1,42 @@
+{
+  "_comment": "Qwen3-TTS-12Hz-1.7B-Base soft/light-voice LoRA example config (r16). 用前把 <...> 换成你的路径。",
+  "base_model": "<PATH_TO>/Qwen3-TTS-12Hz-1.7B-Base",
+  "tokenizer_model": "<PATH_TO>/Qwen3-TTS-Tokenizer-12Hz",
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "include_code_predictor": false
+  },
+  "optim": {
+    "lr": 0.00001,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.05,
+    "max_grad_norm": 1
+  },
+  "training": {
+    "epochs": 3,
+    "batch_size": 1,
+    "grad_accum": 8,
+    "sub_loss_weight": 0.3,
+    "gradient_checkpointing": false,
+    "bf16": true,
+    "seed": 42,
+    "log_every": 10,
+    "sub_align": "prev"
+  },
+  "_notes": {
+    "lr": "先 1 epoch 探 1e-5 起步（官方 README 例 2e-6，argparse 默认 2e-5；社区报 2e-5 有噪声）。",
+    "sub_align": "prev 与推理一致（条件 hidden 取产出 c_t 的前一步）；same 为官方 sft_12hz.py 写法。",
+    "batch_size": "混用不同参考音做 speaker 条件时必须 1（ref_mel 长度不同，batch>1 官方 collate 的 torch.cat 会炸）。"
+  }
+}
