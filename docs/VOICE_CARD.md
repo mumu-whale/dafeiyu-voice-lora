@@ -37,6 +37,12 @@
 
 指标只做旁证/警报，听感为准。
 
-## 引用 / 转载
+## 引用 / 转载 / 商用 / 直播
 
-转载、改编或再发布本声线卡文本，请保留署名 **木鲸（mumu-whale）· 大肥鱼（沐沐）· 声线卡 v1 定版**，并注明 CC BY 4.0 许可与链接（https://creativecommons.org/licenses/by/4.0/）。
+- 转载、改编或再发布本声线卡文本，请保留署名 **木鲸（mumu-whale）· 大肥鱼（沐沐）· 声线卡 v1 定版**，并注明 CC BY 4.0 许可与链接（https://creativecommons.org/licenses/by/4.0/）。
+- **商用 / 直播 / 二创请标注署名**：用这把声线（LoRA 权重、声线卡或生成的音频）直播、发视频、做二创或商用，请在简介里标注：
+
+  > 声线：沐沐（大肥鱼）｜大肥鱼轻语 LoRA v1.0.0｜原作者：木鲸（mumu-whale）
+  > https://github.com/mumu-whale/dafeiyu-voice-lora
+
+- 不得冒用「DeepSeek 官方」名义；个人项目，非 DeepSeek 官方。

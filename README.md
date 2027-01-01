@@ -148,7 +148,14 @@ python tools/make_trial_pack.py --eval-dir out --texts-jsonl examples/eval_texts
 | 模型来源 / 训练基础 | QwenLM/Qwen3-TTS @ 022e286（Apache-2.0）的 Qwen3-TTS-12Hz-1.7B-Base（权重按发布页许可）+ 本仓库的 LoRA 训练方案与脚本 |
 | 使用限制 | 遵守 Qwen3-TTS 的 Apache-2.0 及权重发布许可；不得冒用「DeepSeek 官方」；个人项目，非 DeepSeek 官方；对外转用请保留本署名 |
 
-如果你用这把声线做了作品，欢迎署名「大肥鱼轻语 LoRA v1.0.0 · 木鲸（mumu-whale）」并附仓库链接。
+### 商用 / 直播 / 二创 请标注署名
+
+用这把声线（LoRA 权重、声线卡或生成的音频）**直播、发视频、做二创或商用**，请在简介 / 视频简介 / 发布说明里标注：
+
+> 声线：沐沐（大肥鱼）｜大肥鱼轻语 LoRA v1.0.0｜原作者：木鲸（mumu-whale）
+> https://github.com/mumu-whale/dafeiyu-voice-lora
+
+这是作者的使用要求；声线卡文本按 CC BY 4.0 本身也要求署名（含商用）。不得冒用「DeepSeek 官方」名义。
 
 ## 许可
 
