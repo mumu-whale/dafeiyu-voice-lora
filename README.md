@@ -35,7 +35,7 @@
 
 ## 试听 Demo
 
-`demo/` 里是定版 **e2 + 轻语参考（seed23，x_vector_only，seed42）** 的 7 句试听；`demo/base/` 是同句、同参考、同 seed 的 base 对照。全部逐条 RMS 归一到 −23 dBFS，不改音色。
+`demo/` 里是定版 **e2 + 轻语参考（seed23，x_vector_only，seed42）** 的 7 句试听；`demo/base/` 是同句、同参考、同 seed 的 base 原速对照。全部逐条 RMS 归一到 −23 dBFS。其中 `demo/e2/` 7 条按声线卡做了节奏对齐（超过 3.0 字/s 的用 ffmpeg atempo 保持音高放缓到约 2.8 字/s；短句不动），`demo/base/` 保持未对齐原速。
 
 | # | 场景 | 文本 | e2 | base 对照 |
 |---|---|---|---|---|
@@ -47,7 +47,7 @@
 | 06 | 慵懒 | 嗯……再赖五分钟，就五分钟。 | `demo/e2/06_lazy.wav` | `demo/base/06_lazy.wav` |
 | 07 | 长句 | 如果明天醒来还能听见你的声音，那我大概就不会害怕了。 | `demo/e2/07_longsentence.wav` | `demo/base/07_longsentence.wav` |
 
-听感：e2 比 base 更气声、更慢（voiced .417 / ACF .419 / 2.86 字/s；base .467 / .543 / 3.11）；是**带气声的轻声念白**，不是纯无声的气声耳语。01「登场」是新写的句子，02–07 来自 held-out 评测集。说明见 `demo/README.md`。
+听感：e2 比 base 更气声、更轻软（上表为 held-out 16 句原速评测：e2 2.86 vs base 3.11 字/s；voiced .417 vs .467、ACF .419 vs .543）；是**带气声的轻声念白**，不是纯无声的气声耳语。`demo/e2/` 7 条已节奏对齐，逐条 2.05–2.81 字/s、均值 2.43（01、07 两条长句由 3.59/4.00 放缓到 2.80/2.81；02–06 短句未动）；`demo/base/` 是未对齐的原速对照（均值 2.90）。01「登场」是新写的句子，02–07 来自 held-out 评测集。说明见 `demo/README.md`。
 
 ## 仓库结构
 
